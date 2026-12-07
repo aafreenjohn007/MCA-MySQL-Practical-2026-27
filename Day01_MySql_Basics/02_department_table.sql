@@ -11,6 +11,7 @@ CREATE TABLE IF NOT EXISTS department
     department_name VARCHAR(50) NOT NULL UNIQUE,
     building VARCHAR(50) DEFAULT 'Main Block'
 );
-
+SHOW TABLES;
 -- Display table structure
 DESCRIBE department;
+SHOW CREATE TABLE department;
